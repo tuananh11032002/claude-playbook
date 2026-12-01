@@ -2,6 +2,8 @@
 
 Áp dụng khi viết hoặc sửa code. Mục tiêu: code đọc như một chuỗi khái niệm nghiệp vụ, không phải chuỗi bước cài đặt. Hành vi phải giữ nguyên; chỉ refactor để dễ đọc và dễ bảo trì.
 
+File này là bản tóm tắt. Bộ quy tắc đầy đủ, có mã để dẫn khi review: `coding-rules/README.md`. Hai bên trái nhau thì `coding-rules/` thắng.
+
 ## Quy tắc dễ đọc
 
 | # | Quy tắc |

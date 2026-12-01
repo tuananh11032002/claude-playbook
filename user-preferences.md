@@ -25,6 +25,8 @@
 | Việc to, tách được | Nhiều agent song song, không chờ tuần tự. Xem `multi-agent-workflow.md` |
 | Tốn token | Chủ động tiết kiệm. Xem `token-optimization.md` |
 | Hết một giai đoạn lớn | Gợi ý mở phiên mới, để lại ghi chú |
+| Xin script / curl để test, debug | Đưa thứ gọi vào bản ĐANG DEBUG trên máy (localhost), kèm file import được (`.http` cho Visual Studio, collection Postman). Không đưa URL server đã deploy: ở đó không đặt được breakpoint. Xem `local-debug.md` |
+| Giải thích luồng nhiều hệ thống | Nói rõ bên nào gọi bên nào, lúc nào, lưu gì ở đâu, bao lâu hỏi lại. Thiếu ngữ cảnh là người dùng hỏi lại |
 
 ## Mẫu hướng dẫn thao tác giao diện (người dùng đã khen)
 

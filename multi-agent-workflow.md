@@ -58,6 +58,7 @@ Không kể lại quá trình.
 | Xung đột cả file | Thường do CRLF/LF; xem `windows-pitfalls.md` |
 | Xung đột add/add với trang giữ chỗ | Giữ bản của nhánh tính năng |
 | Sau khi gộp | Kiểm `git diff -- *.csproj` (IDE có thể âm thầm sửa); xoá worktree (mỗi cái ~1 GB bin/obj) |
+| Refactor trình bày cả repo | Chia theo tầng / thư mục KHÔNG chồng file (api, application-1..3, infra-1..2, tests-1..2), mỗi phần một commit "không đổi hành vi". Nghiệm thu: build 0 lỗi, không thêm cảnh báo, SỐ TEST BẰNG trước. Ghi phần chưa làm (đổi hành vi) thành task riêng |
 | Đổi lớn xuyên suốt (đổi tên) | Chỉ làm khi KHÔNG còn agent nào đang chạy |
 
 ## Chọn model và dùng lại agent

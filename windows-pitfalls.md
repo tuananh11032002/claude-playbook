@@ -7,6 +7,7 @@ Những lỗi đã dính thật. Đọc trước khi dùng git nhiều nhánh, v
 | Bẫy | Cách xử lý |
 |---|---|
 | Xung đột CẢ FILE khi merge vì CRLF / LF | Lấy một bên, rồi áp lại phần thay đổi của bên kia bằng `git diff --ignore-cr-at-eol`; hoặc sửa bằng script giữ nguyên kiểu xuống dòng. Đặt `.gitattributes` sớm để tránh |
+| Script `.sh` lưu CRLF trong git, chạy trong container Linux (Alpine) báo lỗi lạ hoặc không chạy | `.gitattributes`: `*.sh text eol=lf`, rồi `git add --renormalize .`. Chữa cháy trên server: `sed -i 's/\r$//' file.sh` rồi khởi động lại container |
 | `__pycache__` bị commit | KHÔNG BAO GIỜ commit; thêm `__pycache__/` và `*.pyc` vào `.gitignore` từ đầu |
 | Xung đột add/add với trang giữ chỗ | Giữ bản của nhánh tính năng |
 | Extension C# của VS Code âm thầm sửa `.csproj` (mất ProjectReference) | Sau mỗi merge chạy `git diff -- *.csproj` |

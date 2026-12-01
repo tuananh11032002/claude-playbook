@@ -20,7 +20,9 @@ Sổ tay kinh nghiệm để Claude đọc ở đầu mỗi dự án mới, kh�
 | `ui-review-checklist.md` | Chấm một màn hình PASS / CHƯA PASS (mã G/Q/T/L/M) |
 | `ux-behaviors.md` | Hành vi chuẩn: tải dần, bàn phím, thông báo, trạng thái, mất kết nối |
 | `help-writing.md` | Viết hướng dẫn, bài học, tài liệu cho người đọc |
-| `coding-style.md` | Viết / sửa code (quy tắc dễ đọc, C# và chung) |
+| `coding-rules/README.md` | Viết / sửa / review code: bộ quy tắc đầy đủ chia theo nền tảng (ENG, PRE, CS, API, NETAPI), có mã để dẫn khi review |
+| `coding-style.md` | Tóm tắt 1 trang quy tắc dễ đọc + quy ước phụ trợ (chi tiết ở `coding-rules/`) |
+| `local-debug.md` | Chạy / debug backend trên máy, profile an toàn, bộ `.http` + Postman, trước khi bấm F5 |
 | `multi-agent-workflow.md` | Chia việc cho nhiều agent, gộp nhánh, chấm kết quả |
 | `token-optimization.md` | Muốn tốn ít token hơn (index code, lọc log, chọn model) |
 | `screenshot-review.md` | Tự động chụp giao diện để chấm (Playwright) |
