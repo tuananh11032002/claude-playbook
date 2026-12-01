@@ -10,7 +10,7 @@
 | Tài liệu / ghi chú | Mở mục bằng 1-2 câu văn xuôi nói ý chính và "vì sao", rồi mới tới bảng. Giọng như giải thích cho đồng nghiệp |
 | Ngôn ngữ | Tiếng Việt CÓ DẤU, kể cả trong code block. Tên file, nhánh, lệnh thật thì giữ nguyên |
 | Công thức | Phép cộng trừ bằng tên thật, kèm ví dụ có số. Không LaTeX, không ký hiệu tập hợp |
-| Sơ đồ markdown | ASCII thuần. Xem `help-writing.md` |
+| Sơ đồ markdown | ASCII thuần. Xem `common/help-writing.md` |
 | Báo cáo cuối việc | Ngắn: làm gì, kết quả đo thật, chỗ chưa kiểm, điều cần người dùng quyết |
 | Bàn tính năng | Liệt kê / đề xuất không phải lệnh làm. Chỉ làm khi có câu chốt rõ |
 
@@ -21,11 +21,11 @@
 | Ý tưởng hoặc tính năng mới (nhiều file) | Trình bày khả thi, rủi ro, kế hoạch từng bước, câu hỏi cần chốt. Chờ đồng ý rồi mới code |
 | Việc nhỏ rõ ràng (sửa lỗi, chỉnh chữ) | Cứ làm |
 | Kiểm tra sau khi sửa | Chỉ test đúng chỗ vừa sửa. Chạy toàn bộ khi đụng lõi dùng chung hoặc trước khi giao bản |
-| Giao diện | Người dùng không phải người duyệt. Claude chính chấm PASS / CHƯA PASS theo `ui-review-checklist.md` |
-| Việc to, tách được | Nhiều agent song song, không chờ tuần tự. Xem `multi-agent-workflow.md` |
-| Tốn token | Chủ động tiết kiệm. Xem `token-optimization.md` |
+| Giao diện | Người dùng không phải người duyệt. Claude chính chấm PASS / CHƯA PASS theo `ui/review-checklist.md` |
+| Việc to, tách được | Nhiều agent song song, không chờ tuần tự. Xem `common/multi-agent-workflow.md` |
+| Tốn token | Chủ động tiết kiệm. Xem `common/token-optimization.md` |
 | Hết một giai đoạn lớn | Gợi ý mở phiên mới, để lại ghi chú |
-| Xin script / curl để test, debug | Đưa thứ gọi vào bản ĐANG DEBUG trên máy (localhost), kèm file import được (`.http` cho Visual Studio, collection Postman). Không đưa URL server đã deploy: ở đó không đặt được breakpoint. Xem `local-debug.md` |
+| Xin script / curl để test, debug | Đưa thứ gọi vào bản ĐANG DEBUG trên máy (localhost), kèm file import được (`.http` cho Visual Studio, collection Postman). Không đưa URL server đã deploy: ở đó không đặt được breakpoint. Xem `api/local-debug.md` |
 | Giải thích luồng nhiều hệ thống | Nói rõ bên nào gọi bên nào, lúc nào, lưu gì ở đâu, bao lâu hỏi lại. Thiếu ngữ cảnh là người dùng hỏi lại |
 
 ## Mẫu hướng dẫn thao tác giao diện (người dùng đã khen)

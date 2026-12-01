@@ -66,4 +66,4 @@ Xóa:
 
 ## Trước lần push đầu lên GitHub
 
-Xem `misc-lessons.md`: quét bí mật, thông tin cá nhân, đường dẫn nội bộ; không chắc thì để private; đổi tên dự án trước lần push đầu.
+Xem `common/misc-lessons.md`: quét bí mật, thông tin cá nhân, đường dẫn nội bộ; không chắc thì để private; đổi tên dự án trước lần push đầu.

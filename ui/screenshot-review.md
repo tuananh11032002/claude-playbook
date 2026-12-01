@@ -33,7 +33,7 @@ Ghi lại mọi request trong lúc chụp. Đạt khi 0 request ra ngoài `127.0
 | Số ảnh | 1-2 mỗi màn: 1920 sáng; thêm tối hoặc 1366 khi cần |
 | Agent | Chụp đủ để lưu nhưng TỰ MỞ XEM tối đa 2 ảnh |
 | Phải có | Trạng thái MỞ HẾT (accordion, nâng cao), không chỉ ảnh mặc định |
-| Kết quả | PASS hoặc CHƯA PASS + mã tiêu chí (xem `ui-review-checklist.md`) |
+| Kết quả | PASS hoặc CHƯA PASS + mã tiêu chí (xem `ui/review-checklist.md`) |
 
 ## Sổ tay có ảnh cho người dùng
 

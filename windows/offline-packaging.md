@@ -59,8 +59,8 @@ Một số phần mềm (ví dụ app GIS) tự tải font thiếu và hiện h�
 
 | Mục | Đã làm? |
 |---|---|
-| Ổ đĩa còn trống đủ để publish + zip (xem `windows-pitfalls.md`) | |
-| Đã nâng số bản + CHANGELOG (xem `release-and-versioning.md`) | |
+| Ổ đĩa còn trống đủ để publish + zip (xem `windows/pitfalls.md`) | |
+| Đã nâng số bản + CHANGELOG (xem `common/release-and-versioning.md`) | |
 | Gói chạy được từ thư mục lạ, không có runtime cài sẵn | |
 | M4 đạt | |
 | Quét bí mật và đường dẫn nội bộ trước khi đưa lên bất cứ đâu | |

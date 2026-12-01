@@ -51,11 +51,11 @@ Không kể lại quá trình.
 
 | Việc | Cách |
 |---|---|
-| Chấm | PASS hoặc CHƯA PASS theo `ui-review-checklist.md` / tiêu chí đã giao |
+| Chấm | PASS hoặc CHƯA PASS theo `ui/review-checklist.md` / tiêu chí đã giao |
 | CHƯA PASS | Gửi danh sách ĐÁNH SỐ "phải sửa" cho CHÍNH agent đó (SendMessage): nó còn ngữ cảnh nên rẻ hơn agent mới |
 | Lỗi chặn hay gặp | Crash, sai ký tự (font, ligature), nút bị xuống dòng |
 | Gộp | `git merge --no-ff` từng nhánh, thứ tự ít xung đột trước; build + chạy FULL test sau mỗi lần gộp |
-| Xung đột cả file | Thường do CRLF/LF; xem `windows-pitfalls.md` |
+| Xung đột cả file | Thường do CRLF/LF; xem `windows/pitfalls.md` |
 | Xung đột add/add với trang giữ chỗ | Giữ bản của nhánh tính năng |
 | Sau khi gộp | Kiểm `git diff -- *.csproj` (IDE có thể âm thầm sửa); xoá worktree (mỗi cái ~1 GB bin/obj) |
 | Refactor trình bày cả repo | Chia theo tầng / thư mục KHÔNG chồng file (api, application-1..3, infra-1..2, tests-1..2), mỗi phần một commit "không đổi hành vi". Nghiệm thu: build 0 lỗi, không thêm cảnh báo, SỐ TEST BẰNG trước. Ghi phần chưa làm (đổi hành vi) thành task riêng |

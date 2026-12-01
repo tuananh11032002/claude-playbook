@@ -1,6 +1,6 @@
 # Làm app Android: bẫy khi build và thử máy
 
-Đọc khi build / cài / thử app Android trên máy ảo hoặc máy thật. Nguyên tắc thiết kế giao diện xem `ui-design-principles.md`.
+Đọc khi build / cài / thử app Android trên máy ảo hoặc máy thật. Nguyên tắc thiết kế giao diện xem `ui/design-principles.md`.
 
 ## Build và cài
 

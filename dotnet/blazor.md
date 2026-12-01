@@ -29,7 +29,7 @@ Mục tiêu: tối đa vùng dữ liệu, mượt với hàng triệu dòng.
 | Chế độ tập trung / toàn màn hình | Ẩn mọi thứ trừ bảng |
 | Chỉ mục vị trí dòng | Lưu offset byte của một dòng cho mỗi N dòng để nhảy nhanh |
 | Đọc dạng luồng (streaming) | Không nạp cả file vào bộ nhớ |
-| Hiện dòng đầu NGAY | Chưa đếm xong tổng số dòng vẫn hiện; số tổng điền sau (xem `ux-behaviors.md`) |
+| Hiện dòng đầu NGAY | Chưa đếm xong tổng số dòng vẫn hiện; số tổng điền sau (xem `ui/ux-behaviors.md`) |
 | Cache | Theo đường dẫn + thời điểm sửa file |
 
 ## Cấu trúc gợi ý
@@ -46,9 +46,9 @@ Mục tiêu: tối đa vùng dữ liệu, mượt với hàng triệu dòng.
 | Việc | Ghi chú |
 |---|---|
 | Chỉ nghe `127.0.0.1` | Không mở ra mạng |
-| Cổng cố định + phát hiện cổng bận | Xem `offline-packaging.md` |
+| Cổng cố định + phát hiện cổng bận | Xem `windows/offline-packaging.md` |
 | Dữ liệu người dùng ở `%LOCALAPPDATA%` | Có biến môi trường để tách khi chạy thử |
-| Chuỗi kết nối lưu | Mã hoá bằng DPAPI (xem `misc-lessons.md` về entropy) |
+| Chuỗi kết nối lưu | Mã hoá bằng DPAPI (xem `common/misc-lessons.md` về entropy) |
 
 ## Việc nền và huỷ
 

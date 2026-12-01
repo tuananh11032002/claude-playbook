@@ -1,6 +1,6 @@
 # Nguyên tắc thiết kế giao diện (dùng cho mọi app)
 
-Đọc khi thiết kế hoặc làm lại bất kỳ giao diện nào: web, máy tính, điện thoại. Chấm một màn hình xem `ui-review-checklist.md`; hành vi chuẩn (tải dần, thông báo, mất kết nối) xem `ux-behaviors.md`.
+Đọc khi thiết kế hoặc làm lại bất kỳ giao diện nào: web, máy tính, điện thoại. Chấm một màn hình xem `ui/review-checklist.md`; hành vi chuẩn (tải dần, thông báo, mất kết nối) xem `ui/ux-behaviors.md`.
 
 ## 1. Quy trình
 

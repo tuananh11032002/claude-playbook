@@ -68,7 +68,7 @@ Mỗi mức 1 icon + 1 màu, ánh xạ ở MỘT nơi trong code. Câu thông b�
 | Lời gọi JS thiếu file hoặc lỗi làm sập cả phiên | Bọc mọi lời gọi JS trong try/catch, hiện lỗi thân thiện |
 | Mất kết nối server | Thanh báo + khung "đang kết nối lại" bằng tiếng Việt |
 | Lỗi chưa bắt | Khung lỗi gọn có nút "Tải lại", không màn trắng |
-| Dán văn bản quá lớn | Chặn phía client trước khi gửi (xem `blazor-notes.md`) |
+| Dán văn bản quá lớn | Chặn phía client trước khi gửi (xem `dotnet/blazor.md`) |
 
 ## Nút khoá và nút kết quả
 

@@ -12,7 +12,7 @@ Những bài học chưa có file riêng. Khi một nhóm đủ lớn thì tách
 | Biến môi trường | Tên mới, nhưng fallback về tên cũ |
 | Khoá localStorage | Khoá mới, fallback về khoá cũ |
 | Thời điểm | Đổi TRƯỚC lần push đầu lên GitHub |
-| Lịch chạy | Chỉ khi không còn agent nào đang chạy (xem `multi-agent-workflow.md`) |
+| Lịch chạy | Chỉ khi không còn agent nào đang chạy (xem `common/multi-agent-workflow.md`) |
 | Sau đổi | `codegraph sync` hoặc init lại; build + full test; quét tên cũ còn sót |
 
 ## Trước lần push đầu tiên
@@ -43,7 +43,7 @@ Lý do: thư viện ghi công thức dạng chuỗi không kèm giá trị cache
 
 ## Docker Compose
 
-Env không bao giờ build lại image; env đổi thì recreate container (từ image cũ). Chi tiết bảng ở `help-writing.md`. Với stack nhiều dự án chạy chung host, luôn đặt tên project (`-p`) để các lệnh không đụng stack khác.
+Env không bao giờ build lại image; env đổi thì recreate container (từ image cũ). Chi tiết bảng ở `common/help-writing.md`. Với stack nhiều dự án chạy chung host, luôn đặt tên project (`-p`) để các lệnh không đụng stack khác.
 
 ## Site "sập" dù app khỏe (mạng / DNS)
 
@@ -61,16 +61,6 @@ Khi site không vào được mà container báo healthy: nghi DNS. Bẫy deadlo
 ## Tải dữ liệu từ dịch vụ ngoài
 
 Lấy từng endpoint thật rồi ghi lại cấu trúc phản hồi vào một file ghi chú ngắn trước khi code; đọc thử bằng một lần gọi thật, đừng đoán.
-
-## Cache trong bộ nhớ (backend)
-
-| Bẫy | Cách làm đúng |
-|---|---|
-| Lớp cache đăng ký Scoped / Transient | Phải là Singleton; không thì mỗi request một object mới, cache luôn rỗng, khoá cũng vô dụng |
-| Khoá kép (kiểm, chờ khoá, kiểm lại) nhưng lần gọi lỗi không được ghi nhớ | Cả hàng request đang chờ lần lượt gọi lại dịch vụ đang chết, người cuối chờ N x timeout. Nhớ "vừa lỗi lúc X", trong ~30 giây sau trả bản cũ |
-| Điều kiện "quá N phút thì nạp lại" nằm sau một vế luôn đúng | Hạn N phút thành chết, comment nói một đằng code làm một nẻo. Đọc lại điều kiện xem vế nào thật sự quyết định |
-| Cache chỉ trong RAM | Restart là mất; chạy nhiều pod thì mỗi pod một bản. Dấu nào phải đồng bộ (vd admin chặn) thì để trong DB |
-| Cache hạn dùng, chỉ làm mới khi có request | Trang quản trị đọc DB có thể hiện số cũ với người lâu không mở app; cần job nền hoặc nút "hỏi lại" nếu admin cần số đúng |
 
 ## Việc đã nhắc là phải nhớ
 

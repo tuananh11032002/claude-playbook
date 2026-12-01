@@ -80,4 +80,4 @@ Người chấm là Claude chính (lead), không phải người dùng. Màn nà
 | Bảng tự kiểm | Theo mã trên: Đạt / Không áp dụng / Chưa đạt (lý do) |
 | Kiểm M4 | Log request của trình duyệt khi chụp, không có địa chỉ ngoài |
 
-Lead chỉ xem 1-2 ảnh mỗi màn (xem `screenshot-review.md`).
+Lead chỉ xem 1-2 ảnh mỗi màn (xem `ui/screenshot-review.md`).

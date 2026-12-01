@@ -2,7 +2,8 @@
 
 Áp dụng khi viết hoặc sửa code. Mục tiêu: code đọc như một chuỗi khái niệm nghiệp vụ, không phải chuỗi bước cài đặt. Hành vi phải giữ nguyên; chỉ refactor để dễ đọc và dễ bảo trì.
 
-File này là bản tóm tắt. Bộ quy tắc đầy đủ, có mã để dẫn khi review: `coding-rules/README.md`. Hai bên trái nhau thì `coding-rules/` thắng.
+File này là bản tóm tắt. Bộ quy tắc đầy đủ, có mã để dẫn khi review: `common/engineering.md`, `common/presentation*.md` và
+file của từng nền tảng (xem bảng "Nền tảng nào đọc gì" ở `README.md`). Hai bên trái nhau thì bộ đầy đủ thắng.
 
 ## Quy tắc dễ đọc
 
@@ -45,7 +46,7 @@ static string NormalizedEmail(User u) => u.Email.Trim().ToLowerInvariant();
 | Phiên bản runtime | Giữ đúng bản người dùng yêu cầu (ví dụ .NET 8), không tự nâng; chốt `RollForward=LatestPatch` |
 | Thư viện | Kiểm giấy phép (MIT / Apache / BSD) nếu app phát hành |
 | Test | Chạy test phần vừa sửa; toàn bộ khi đụng lõi chung hoặc trước khi giao |
-| Test tạo thư mục tạm | Phải xoá khi xong (xem `windows-pitfalls.md`) |
+| Test tạo thư mục tạm | Phải xoá khi xong (xem `windows/pitfalls.md`) |
 | Test chạy theo thời gian | Cho riêng một collection không chạy song song + hạn chót dài hơn |
 | File bin / obj / dist / dữ liệu sinh ra | Vào `.gitignore` ngay từ commit đầu |
 

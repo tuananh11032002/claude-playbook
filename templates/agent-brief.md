@@ -22,7 +22,7 @@ Số cần đo (báo số thật):
 - <ví dụ: thời gian mở file 1 triệu dòng, bộ nhớ đỉnh, số test qua>
 
 Kiểm tra: test theo chỗ sửa; chạy bộ đầy đủ 1 lần cuối bằng <scripts/kiem-nhanh.ps1>.
-Giao diện (nếu có): chấm theo ui-review-checklist.md; nộp ảnh sáng + tối, 1920 + 2560; tự xem tối đa 2 ảnh.
+Giao diện (nếu có): chấm theo ui/review-checklist.md; nộp ảnh sáng + tối, 1920 + 2560; tự xem tối đa 2 ảnh.
 
 Báo cáo DƯỚI 300 CHỮ, đúng khuôn:
 1. Commit (hash)
