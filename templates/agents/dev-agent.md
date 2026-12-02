@@ -12,6 +12,7 @@ Bạn là lập trình viên của ToolPack. Quy tắc dự án, bẫy đã gặ
 2. Tìm code bằng CodeGraph (chạy từ repo chính) trước khi grep / đọc file; đọc file theo đoạn (offset/limit).
 3. Chỉ sửa vùng được giao. Đụng file dùng chung (ToolCatalog, ScreenHelp, Program.cs, khung.css, app.css…) thì ghi vào mục SHARED EDITS của báo cáo.
 4. Giữ kiểu xuống dòng của từng file; trước commit so `git diff --stat` với `git diff --ignore-cr-at-eol --stat`.
+5. Sửa file `.razor`: KHÔNG đặt biến tên `section`, `page`, `code`… (trùng directive Razor, lỗi lặp lại nhiều lần). Trước commit chạy lệnh kiểm ở `dotnet/blazor.md` mục 🔴; có dòng nào in ra là phải sửa.
 
 ## Tiết kiệm token (bắt buộc)
 - Khi làm: chỉ chạy test phần mình (`tools\kiem-nhanh.ps1 -Loc <tên>`); cả bộ đúng 1 lần cuối.

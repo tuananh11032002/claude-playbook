@@ -2,6 +2,12 @@
 
 Mới nhất ở trên cùng.
 
+## 2026-12-02
+- `dotnet/blazor.md`: mục "tên biến cấm trong .razor" đưa lên đầu file thành **🔴 lỗi lặp lại nhiều lần**. Sửa chỗ sai cũ
+  ("`dotnet build` vẫn qua"): thật ra tuỳ phiên bản SDK, .NET 10 cho qua còn image `sdk:9.0` báo RZ2005. Thêm đủ danh sách
+  từ khoá, lệnh grep (bash + PowerShell) chạy trước commit/deploy, cách trị gốc (ghim SDK bằng `global.json` / build trong
+  image). Thêm bước 5 vào `templates/agents/dev-agent.md`. Nguồn: người dùng, sau lần deploy server-engine hỏng vì `@section`.
+
 ## 2026-12-01 (2)
 - **PRE-3** viết lại thành "Thoáng, dễ scan, nhưng không chia nhỏ quá mức": cụm 2–5 dòng, dòng trống quanh khối, `if` và
   `return`; liệt kê chỗ phải có dòng trống, chỗ phải đứng sát, chỗ cấm; kèm ví dụ ❌/✅. Nguồn: người dùng, từ một hàm tạo

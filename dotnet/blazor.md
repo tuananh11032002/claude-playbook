@@ -2,6 +2,40 @@
 
 Dành cho app chạy cục bộ cho một người dùng (mở bằng trình duyệt tại 127.0.0.1), không phải web nhiều người.
 
+## 🔴 Lỗi lặp lại nhiều lần: biến tên `section` (và các từ khoá Razor khác) trong file .razor
+
+Đã dính **nhiều lần**, lần gần nhất 2026-12-02: build trên máy xanh, build trong Docker đỏ, deploy hỏng giữa chừng.
+
+```razor
+@if (item.Section is { } section)          @* ❌ đặt biến tên section *@
+{
+    <div>@section</div>                    @* ❌ Razor đọc thành directive @section *@
+}
+```
+Lỗi: `RZ2005: The 'section' directive must appear at the start of the line` + `RZ1011`.
+
+**Vì sao lọt:** báo hay không tuỳ **phiên bản SDK / trình biên dịch Razor**. SDK .NET 10 build project `net9.0` thì
+**cho qua**; image `mcr.microsoft.com/dotnet/sdk:9.0` và Visual Studio thì **báo lỗi**. ⇒ "build local xanh" KHÔNG chứng
+minh gì. Agent viết code hay vấp vì `section` là tên tự nhiên cho "nhóm mục" trong menu, palette, danh sách.
+
+**Quy tắc:** trong file `.razor`, KHÔNG đặt biến / tham số / biến vòng lặp / biến pattern trùng tên directive Razor:
+`section` · `page` · `code` · `functions` · `inject` · `layout` · `model` · `using` · `namespace` · `attribute` ·
+`implements` · `inherits` · `typeparam` · `preservewhitespace` · `rendermode`. Dùng tên rõ nghĩa: `sectionTitle`,
+`menuSection`, `pageInfo`, `codeText`, `layoutName`.
+
+**Kiểm trước khi commit / deploy** (in ra dòng nào là có lỗi; không in gì là sạch):
+```bash
+grep -rnE '\S.*@(section|page|code|functions|inject|layout|model|using|namespace|attribute|implements|inherits|typeparam|preservewhitespace)\b' --include=*.razor .
+```
+```powershell
+Get-ChildItem -Recurse -Filter *.razor | Select-String -CaseSensitive -Pattern '\S.*@(section|page|code|functions|inject|layout|model|using|namespace|attribute|implements|inherits|typeparam|preservewhitespace)\b'
+```
+Lệnh chỉ bắt `@từ-khoá` nằm GIỮA dòng (directive thật luôn đứng đầu dòng nên không bị báo nhầm). `@rendermode="..."` giữa
+dòng là thuộc tính hợp lệ nên không có trong danh sách.
+
+**Gốc rễ:** build bằng đúng SDK của nơi deploy. Ghim SDK bằng `global.json` cùng major với image Docker, hoặc build thử
+trong image: `docker run --rm -v "$PWD:/src" -w /src mcr.microsoft.com/dotnet/sdk:9.0 dotnet build <project>.csproj`.
+
 ## Bảng bẫy và cách xử lý
 
 | Chủ đề | Bẫy | Cách xử lý |
@@ -15,6 +49,7 @@ Dành cho app chạy cục bộ cho một người dùng (mở bằng trình duy
 | Kiểm tra kết nối DB | Treo đến hết timeout dài của driver | Tiền kiểm DNS (3 s) rồi TCP (5 s), báo rõ bước hỏng |
 | Font code / ô monospace | Ligature biến `>=` thành dấu lớn hơn hoặc bằng và `<>` thành hình thoi | `font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0` |
 | Thiếu file JS làm sập phiên | Lời gọi JS ném lỗi | Bọc try/catch mọi lời gọi JS interop |
+| Biến tên `section`, `page`, `code`… trong .razor | RZ2005/RZ1011 — chỉ hiện trên SDK cũ hơn máy dev | Xem mục 🔴 ở trên: đổi tên + grep trước khi commit |
 
 ## Viewer dữ liệu lớn kiểu Excel
 
@@ -53,9 +88,3 @@ Mục tiêu: tối đa vùng dữ liệu, mượt với hàng triệu dòng.
 ## Việc nền và huỷ
 
 Mỗi việc nền có `CancellationToken`, nút Huỷ, và dòng chữ trạng thái cụ thể. Đổi input thì huỷ việc cũ trước khi chạy việc mới. Cập nhật giao diện từ luồng nền qua `InvokeAsync`, nhưng chỉ sau khi chắc chắn không giữ khoá nào mà `InvokeAsync` cần.
-
-## Tên biến cấm trong file .razor
-
-| Bẫy | Cách tránh |
-|---|---|
-| Đặt biến `section` rồi viết `@section.Label`: Razor của Visual Studio hiểu `@section` là directive, báo RZ2005/RZ1011 (`dotnet build` vẫn qua nên dễ lọt) | Không đặt biến trùng từ khoá Razor: `section`, `page`, `code`, `inject`, `model`, `layout`... Dùng tên rõ nghĩa: `menuSection` |
