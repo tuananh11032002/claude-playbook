@@ -67,10 +67,23 @@ Không kể lại quá trình.
 |---|---|
 | Mặc định, việc nhỏ và vừa | Sonnet |
 | Engine, kiến trúc, đổi tên toàn bộ, việc khó | Mạnh nhất |
-| Việc tiếp theo cùng khu vực | SendMessage cho agent cũ, không tạo mới |
+| Việc tiếp theo cùng khu vực | SendMessage cho agent cũ, không tạo mới. Ngoại lệ: agent đã dùng quá khoảng 450 nghìn token thì thay agent mới, giao bằng file danh sách việc (agent ngữ cảnh quá dài hay báo đã sửa mà chưa sửa) |
 | Việc nhỏ cùng khu vực | Gom vào 1 agent |
 
 Agent bị dừng vì hết phiên đăng nhập không phải lỗi code; gọi chạy tiếp.
+
+## Dây chuyền dài, sửa nhiều lượt (bài học dựng video 35 phút, 3 nhóm agent, 21/12/2026)
+
+| Luật | Vì sao |
+|---|---|
+| **Kiểm phần dùng chung trước khi chia việc** (thư viện, tài sản, mẫu): soi độc lập ĐẠT rồi mới cho các nhóm làm | Sửa phần chung khi các nhóm đang làm thì mỗi lần sửa sinh lỗi mới, và phải soi lại toàn bộ |
+| Soi trên bản rẻ (ảnh tĩnh, bản nháp) trước khi chạy bước đắt (xuất video mất 3 giờ) | Lỗi lộ ra sau bước đắt thì phải trả lại toàn bộ chi phí |
+| Người soi độc lập với người làm. Lỗi ghi thành FILE: mã chỗ lỗi, tọa độ, muốn thấy gì. Soi lại đúng các chỗ đã sửa | Giao bằng lời thì agent sửa thiếu; người tự chấm bài mình hay cho qua |
+| Báo cáo có câu "chưa kiểm" hay "chưa mở ảnh" thì tính là CHƯA XONG | Nhiều báo cáo "đã sửa" mà chưa ai nhìn kết quả |
+| Lỗi lặp ở nhiều nhóm thì sửa một lần ở phần chung, và thêm kiểm tra tự động nếu máy bắt được | Vá riêng từng nhóm làm các nhóm lệch nhau; kiểm tra tự động rẻ hơn agent soi |
+| Việc nặng (xuất video, build lớn) do lead chạy nền, từng việc một; agent chỉ chạy bước nhẹ | Máy ít RAM: nhiều agent cùng chạy việc nặng thì cả máy treo |
+| Lead đọc lại nguồn gốc (đặc tả, kịch bản) trước khi ra lệnh thêm thứ mới | Một lệnh thêm sai (thêm nhân vật đã chết vào cảnh) mất một lượt sửa |
+| Học được luật mới thì ghi ngay vào file quy trình chung của dự án, không đợi xong việc | Agent của lần sau chỉ đọc file chung, không đọc file giao việc riêng của lần trước |
 
 ## Kiểm tra khi agent mới chạy
 
