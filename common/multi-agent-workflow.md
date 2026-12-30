@@ -85,6 +85,15 @@ Agent bị dừng vì hết phiên đăng nhập không phải lỗi code; gọi
 | Lead đọc lại nguồn gốc (đặc tả, kịch bản) trước khi ra lệnh thêm thứ mới | Một lệnh thêm sai (thêm nhân vật đã chết vào cảnh) mất một lượt sửa |
 | Học được luật mới thì ghi ngay vào file quy trình chung của dự án, không đợi xong việc | Agent của lần sau chỉ đọc file chung, không đọc file giao việc riêng của lần trước |
 
+## Người duyệt xem bản rẻ trước bước đắt (bài học video 30/12/2026)
+
+- Đưa người quyết định (user) bản RẺ nhất đủ để chê: kịch bản, bản nghe, demo 60–90 giây nháp. Chỉ khi họ duyệt mới làm bước tốn công (thu giọng cả bài, dựng, render). Lần trước dựng xong mới đưa kịch bản, bị bỏ: mất ~3 ngày công.
+- AI / hội đồng AI chỉ soát lỗi đo được (logic, luật, kỹ thuật) hoặc góp ý kèm bản đưa user. Không làm cổng hay / dở: AI chấm "ĐẠT" 3 bản liền trong 14 phút, user vẫn chê.
+- Một file gốc; bản dịch / bản đọc cho user do cùng agent xuất lại mỗi vòng. Sửa tay 2 nơi song song là ghi đè nhau.
+- Đo bằng máy ngay khi có bản (đếm chữ ra phút theo tốc độ đo thật), đừng đợi dựng xong mới biết dài.
+- Đầu vào (nhân vật, tài sản) phải sẵn trước khi demo; thiếu thì làm đầu vào trước, đừng dựng rồi nằm chờ.
+- Ghi thành 1 file luồng chung (các bước + mỗi dự án khác ở đâu), các thẻ việc chỉ trỏ tới.
+
 ## Kiểm tra khi agent mới chạy
 
 Chờ thông báo hoàn thành, không dò kết quả liên tục. Đừng tự làm lại phần đã giao.
