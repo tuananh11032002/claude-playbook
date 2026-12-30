@@ -69,3 +69,12 @@ Lấy từng endpoint thật rồi ghi lại cấu trúc phản hồi vào một
 | Người dùng chốt một quy tắc ("lưu rule đó lại") | Ghi vào đúng file của playbook này trong cùng lượt |
 | Người dùng chê một cách làm | Ghi nguyên nhân (why) để không lặp lại |
 | Phát hiện bẫy mới | Thêm một dòng bảng, không viết đoạn dài |
+
+## Soát bằng chính thứ người dùng xem (bài học đồ nét nhân vật, 30/12/2026)
+
+| Bẫy | Cách tránh |
+|---|---|
+| Soát bằng ảnh kiểm do mình vẽ lại theo cách khác (chỉ vẽ viền, không tô nền) nên không thấy chỗ hỏng trong file thật | Chụp đúng file giao (SVG/HTML qua trình duyệt headless) rồi đặt cạnh ảnh gốc, soát từng bộ phận |
+| Vẽ SVG nhiều mảng: mảng bao ngoài tô nền trắng, vẽ sau, đè mất mảng nằm trong | Vẽ mảng to trước, mảng nhỏ sau |
+| Nét mảnh 1 điểm ảnh: lấy đường viền rồi làm mượt thì thành đường không bề dày, vô hình | Cho nét hở độ dày tối thiểu (thêm viền mỏng cùng màu) |
+| Mảng đặc có lỗ sáng bên trong (tròng mắt + đốm sáng) bị coi là đường viền | Lấp lỗ trước rồi mới xét vòng ngoài; lỗ sáng nhỏ vẽ lại màu trắng |
